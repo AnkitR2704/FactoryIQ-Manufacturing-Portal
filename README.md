@@ -1,3 +1,7 @@
+
+This Dashboard/Portal is created using ReactJS by integrating gemini cli and antigravity.
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
