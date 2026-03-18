@@ -1,0 +1,222 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  /* Premium animated gradient background */
+  background: linear-gradient(-45deg, #0f172a, #1e1b4b, #312e81, #0f172a);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  padding: 40px 20px;
+  overflow: hidden;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.login-card {
+  margin-top: 1vh;
+  margin-bottom: 1vh;
+  background: var(--bg-sidebar);
+  /* Matches #0f172a */
+  width: 100%;
+  max-width: 500px;
+  /* Increased from 440px */
+  padding: 24px 32px;
+  /* Reduced vertical from 32px */
+  border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+  color: white;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 16px;
+  /* Reduced from 24px */
+}
+
+.logo-icon {
+  display: inline-flex;
+  padding: 10px;
+  /* Reduced from 12px */
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  /* Reduced from 16px */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.login-header h1 {
+  font-size: 1.5rem;
+  /* Reduced from 1.75rem */
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+  /* Reduced from 8px */
+}
+
+.login-header p {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  /* Reduced from 0.95rem */
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* Reduced from 16px */
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 4px;
+  /* Reduced from 6px */
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-wrapper svg {
+  position: absolute;
+  left: 12px;
+  color: #94a3b8;
+}
+
+.input-wrapper input,
+.input-wrapper select {
+  width: 100%;
+  padding: 12px 42px 12px 42px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+  background-color: #1c2437;
+  /* Solid color instead of rgba for better consistency */
+  color: white;
+}
+
+.input-wrapper input::placeholder {
+  color: #94a3b8;
+  opacity: 1;
+}
+
+.input-wrapper input:focus,
+.input-wrapper select:focus {
+  outline: none;
+  border-color: var(--primary);
+  background-color: #242e45;
+  /* Slightly lighter on focus */
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* Custom Autofill Styles to prevent browser default white background */
+.input-wrapper input:-webkit-autofill,
+.input-wrapper input:-webkit-autofill:hover,
+.input-wrapper input:-webkit-autofill:focus,
+.input-wrapper input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 40px #1c2437 inset !important;
+  -webkit-text-fill-color: white !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+.login-form select.role-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+}
+
+.input-wrapper select option {
+  background-color: #1e293b;
+  color: white;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.forgot-link {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.login-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background: #4338ca;
+}
+
+.login-help {
+  margin-top: 16px;
+  /* Reduced from 20px */
+  text-align: center;
+  font-size: 0.8125rem;
+  /* Slightly smaller */
+  color: #94a3b8;
+}
+
+.login-help a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.login-footer-text {
+  margin-top: auto;
+  margin-bottom: 20px;
+  font-size: 0.7rem;
+  /* Slightly smaller */
+  color: #94a3b8;
+  text-align: center;
+}
